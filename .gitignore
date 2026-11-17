@@ -1,0 +1,7 @@
+# render.mjs 가 만드는 두 표기본과 generic 공개용 묶음. 공개 저장소에는 README.md 하나만 둡니다.
+dist/
+
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
