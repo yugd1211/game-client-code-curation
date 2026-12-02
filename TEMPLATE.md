@@ -7,7 +7,7 @@ node render.mjs                      # curation.config.json 의 employerNaming �
 node render.mjs --naming generic     # 회사·게임명을 뺀 표기
 node render.mjs --site-config ../web/site.config.json   # 웹과 같은 설정값을 따름
 node render.mjs --package-generic    # generic 공개용 묶음을 dist/generic/ 에 만들고 검사
-node check-links.mjs                 # 링크와 줄 범위 검사, 결과는 link-check.json
+node check-links.mjs                 # 외부 링크 응답 검사, 결과는 link-check.json
 ```
 
 표기는 `--naming`, `--site-config` 파일의 `employerNaming`, `curation.config.json`의 `employerNaming` 순서로 정해집니다. 어느 쪽으로 만들든 `dist/`에 두 표기본이 함께 나오고, 고른 쪽이 `README.md`가 됩니다.
@@ -31,7 +31,7 @@ node check-links.mjs                 # 링크와 줄 범위 검사, 결과는 li
 
 1. `node render.mjs --package-generic`으로 `dist/generic/`에 실명 설정을 뺀 파일만 모읍니다.
 2. `dist/generic/`에서 `node check-links.mjs`를 실행해 그 표기 기준의 `link-check.json`을 만듭니다.
-3. `dist/generic/`의 내용을 이력이 없는 새 저장소로 올립니다. 실명 표기로 한 번이라도 커밋한 저장소는 과거 커밋에 값이 남으므로 다시 쓰지 않습니다.
+3. `dist/generic/`의 내용을 이력이 없는 새 저장소로 올립니다. 기존 저장소의 변경 이력에는 이전 표기가 남습니다.
 
 1번은 묶음의 모든 파일에서 식별어를 대소문자 구분 없이 찾습니다. 하나라도 나오면 묶음을 지우고 멈춥니다.
 

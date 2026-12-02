@@ -1,117 +1,25 @@
 {
   "summary": {
-    "checkedAt": "2026-11-17",
+    "checkedAt": "2026-12-02",
     "files": [
       "README.md",
       "README.template.md"
     ],
-    "total": 35,
-    "blob": 19,
-    "commit": 13,
-    "page": 3,
+    "total": 7,
+    "blob": 0,
+    "commit": 0,
+    "page": 7,
     "failed": 0
   },
   "results": [
     {
-      "url": "https://github.com/KGAMeta8PreCollaboration/JumacGame/blob/c6c662db6f3e9a0949b2b77d8e4bb05778e448d0/Project/Assets/03.Code/Scripts/Inventory/Presenter/InventoryPresenter.cs#L14-L38",
+      "url": "https://github.com/KGAMeta8PreCollaboration/JumacGame",
       "ok": true,
       "status": 200,
-      "kind": "blob",
-      "lines": "14-38",
-      "fileLines": 127
+      "kind": "page"
     },
     {
-      "url": "https://github.com/KGAMeta8PreCollaboration/JumacGame/blob/c6c662db6f3e9a0949b2b77d8e4bb05778e448d0/Project/Assets/03.Code/Scripts/Lobby/LobbyManager.cs#L57-L93",
-      "ok": true,
-      "status": 200,
-      "kind": "blob",
-      "lines": "57-93",
-      "fileLines": 186
-    },
-    {
-      "url": "https://github.com/KGAMeta8PreCollaboration/JumacGame/commit/03a28c838ad3a07eb4340b91a61e8fba0c6d7812",
-      "ok": true,
-      "status": 200,
-      "kind": "commit"
-    },
-    {
-      "url": "https://github.com/KGAMeta8PreCollaboration/JumacGame/commit/1adaf237f24df9a22f1c954a4347139c15b6f1b0",
-      "ok": true,
-      "status": 200,
-      "kind": "commit"
-    },
-    {
-      "url": "https://github.com/KGAMeta8PreCollaboration/JumacGame/commit/a61adbfcd2f15dfc2e3a92bf607bd61b3ea6b4e7",
-      "ok": true,
-      "status": 200,
-      "kind": "commit"
-    },
-    {
-      "url": "https://github.com/KGAMeta8PreCollaboration/NT/blob/2ac25cb49dd99c5c24ff0281d24a6dfd65a0aca9/ProjectNT/Assets/03.Code/Scripts/Notes/Note.cs#L101-L114",
-      "ok": true,
-      "status": 200,
-      "kind": "blob",
-      "lines": "101-114",
-      "fileLines": 115
-    },
-    {
-      "url": "https://github.com/KGAMeta8PreCollaboration/NT/blob/2ac25cb49dd99c5c24ff0281d24a6dfd65a0aca9/ProjectNT/Assets/03.Code/Scripts/Notes/Note.cs#L70-L79",
-      "ok": true,
-      "status": 200,
-      "kind": "blob",
-      "lines": "70-79",
-      "fileLines": 115
-    },
-    {
-      "url": "https://github.com/KGAMeta8PreCollaboration/NT/blob/3e36a415db02359b8c82c60b1aaa5272aafd45eb/ProjectNT/Assets/03.Code/Scripts/Notes/ProjectToLoadedData.cs#L13-L34",
-      "ok": true,
-      "status": 200,
-      "kind": "blob",
-      "lines": "13-34",
-      "fileLines": 80
-    },
-    {
-      "url": "https://github.com/KGAMeta8PreCollaboration/NT/blob/b785d434602feb748b91ef1ae402591e29bfa645/ProjectNT/Assets/03.Code/Scripts/Notes/AudioManager.cs#L70-L81",
-      "ok": true,
-      "status": 200,
-      "kind": "blob",
-      "lines": "70-81",
-      "fileLines": 92
-    },
-    {
-      "url": "https://github.com/KGAMeta8PreCollaboration/NT/blob/b785d434602feb748b91ef1ae402591e29bfa645/ProjectNT/Assets/03.Code/Scripts/Notes/NoteGenerator.cs#L34-L67",
-      "ok": true,
-      "status": 200,
-      "kind": "blob",
-      "lines": "34-67",
-      "fileLines": 68
-    },
-    {
-      "url": "https://github.com/KGAMeta8PreCollaboration/NT/commit/2ac25cb49dd99c5c24ff0281d24a6dfd65a0aca9",
-      "ok": true,
-      "status": 200,
-      "kind": "commit"
-    },
-    {
-      "url": "https://github.com/KGAMeta8PreCollaboration/NT/commit/3e36a415db02359b8c82c60b1aaa5272aafd45eb",
-      "ok": true,
-      "status": 200,
-      "kind": "commit"
-    },
-    {
-      "url": "https://github.com/KGAMeta8PreCollaboration/NT/commit/b785d434602feb748b91ef1ae402591e29bfa645",
-      "ok": true,
-      "status": 200,
-      "kind": "commit"
-    },
-    {
-      "url": "https://github.com/KGAMeta8PreCollaboration/NT/commit/c4af792b14b225aa946f6884feccb76d5af5a964",
-      "ok": true,
-      "status": 200,
-      "kind": "commit"
-    },
-    {
-      "url": "https://github.com/KGAMeta8PreCollaboration/NT/tree/1f4a681a80ab9a1bfd38a6fe0f488ae75fb13dac/ProjectNT/Assets/03.Code/Scripts",
+      "url": "https://github.com/KGAMeta8PreCollaboration/NT",
       "ok": true,
       "status": 200,
       "kind": "page"
@@ -123,136 +31,22 @@
       "kind": "page"
     },
     {
-      "url": "https://github.com/yugd1211/DarkShield/blob/2a779961ebef1861cef914dd2e66e244576283a4/DarkShield/Assets/02.Scripts/Interactable/Portal.cs#L52-L55",
+      "url": "https://github.com/yugd1211/DarkShield",
       "ok": true,
       "status": 200,
-      "kind": "blob",
-      "lines": "52-55",
-      "fileLines": 56
+      "kind": "page"
     },
     {
-      "url": "https://github.com/yugd1211/DarkShield/blob/2a779961ebef1861cef914dd2e66e244576283a4/DarkShield/Assets/02.Scripts/Managers/GameManager.cs#L25-L46",
+      "url": "https://github.com/yugd1211/IAmSurvivor",
       "ok": true,
       "status": 200,
-      "kind": "blob",
-      "lines": "25-46",
-      "fileLines": 83
+      "kind": "page"
     },
     {
-      "url": "https://github.com/yugd1211/DarkShield/blob/2a779961ebef1861cef914dd2e66e244576283a4/DarkShield/Assets/02.Scripts/Stage/BattleStage.cs#L19-L46",
+      "url": "https://github.com/yugd1211/MazeGame_ConsoleProject",
       "ok": true,
       "status": 200,
-      "kind": "blob",
-      "lines": "19-46",
-      "fileLines": 48
-    },
-    {
-      "url": "https://github.com/yugd1211/DarkShield/blob/2a779961ebef1861cef914dd2e66e244576283a4/DarkShield/Assets/02.Scripts/Stage/Stage.cs#L30-L40",
-      "ok": true,
-      "status": 200,
-      "kind": "blob",
-      "lines": "30-40",
-      "fileLines": 49
-    },
-    {
-      "url": "https://github.com/yugd1211/DarkShield/blob/2a779961ebef1861cef914dd2e66e244576283a4/DarkShield/Assets/02.Scripts/Stage/StageManager.cs#L5-L45",
-      "ok": true,
-      "status": 200,
-      "kind": "blob",
-      "lines": "5-45",
-      "fileLines": 129
-    },
-    {
-      "url": "https://github.com/yugd1211/DarkShield/blob/2a779961ebef1861cef914dd2e66e244576283a4/DarkShield/Assets/02.Scripts/Stage/StageManager.cs#L93-L128",
-      "ok": true,
-      "status": 200,
-      "kind": "blob",
-      "lines": "93-128",
-      "fileLines": 129
-    },
-    {
-      "url": "https://github.com/yugd1211/DarkShield/commit/4d11ffd57725fefe4f39f1bbfbafd3f4dc711225",
-      "ok": true,
-      "status": 200,
-      "kind": "commit"
-    },
-    {
-      "url": "https://github.com/yugd1211/DarkShield/commit/6c308eb71a186c7e4f4122314c78835122b616df",
-      "ok": true,
-      "status": 200,
-      "kind": "commit"
-    },
-    {
-      "url": "https://github.com/yugd1211/DarkShield/commit/b10e741ebcd8703359eeb34e2df87c7c19e20400",
-      "ok": true,
-      "status": 200,
-      "kind": "commit"
-    },
-    {
-      "url": "https://github.com/yugd1211/DarkShield/commit/d475539ef3c7997efbe16179c0524be33c2e2ffd",
-      "ok": true,
-      "status": 200,
-      "kind": "commit"
-    },
-    {
-      "url": "https://github.com/yugd1211/IAmSurvivor/blob/fd7af99786472d094367a02da9d67c8db7660353/Assets/Scripts/Core/Observer/Subject.cs#L18-L26",
-      "ok": true,
-      "status": 200,
-      "kind": "blob",
-      "lines": "18-26",
-      "fileLines": 41
-    },
-    {
-      "url": "https://github.com/yugd1211/IAmSurvivor/blob/fd7af99786472d094367a02da9d67c8db7660353/Assets/Scripts/Core/Visitor/AchieveCondition.cs#L3-L34",
-      "ok": true,
-      "status": 200,
-      "kind": "blob",
-      "lines": "3-34",
-      "fileLines": 121
-    },
-    {
-      "url": "https://github.com/yugd1211/IAmSurvivor/blob/fd7af99786472d094367a02da9d67c8db7660353/Assets/Scripts/Core/Visitor/AchieveCondition.cs#L36-L57",
-      "ok": true,
-      "status": 200,
-      "kind": "blob",
-      "lines": "36-57",
-      "fileLines": 121
-    },
-    {
-      "url": "https://github.com/yugd1211/IAmSurvivor/blob/fd7af99786472d094367a02da9d67c8db7660353/Assets/Scripts/GamePlay/Achieve.cs#L38-L66",
-      "ok": true,
-      "status": 200,
-      "kind": "blob",
-      "lines": "38-66",
-      "fileLines": 67
-    },
-    {
-      "url": "https://github.com/yugd1211/IAmSurvivor/commit/260515f6a580700f6c972a53228df59e7389af36",
-      "ok": true,
-      "status": 200,
-      "kind": "commit"
-    },
-    {
-      "url": "https://github.com/yugd1211/IAmSurvivor/commit/3202bce53761469bbee0c32225ced7d22a50de6e",
-      "ok": true,
-      "status": 200,
-      "kind": "commit"
-    },
-    {
-      "url": "https://github.com/yugd1211/MazeGame_ConsoleProject/blob/46e3a0756589529e79465987136a5e94d220d977/MazeGame/Map.cpp#L10-L14",
-      "ok": true,
-      "status": 200,
-      "kind": "blob",
-      "lines": "10-14",
-      "fileLines": 165
-    },
-    {
-      "url": "https://github.com/yugd1211/MazeGame_ConsoleProject/blob/46e3a0756589529e79465987136a5e94d220d977/MazeGame/Map.cpp#L69-L102",
-      "ok": true,
-      "status": 200,
-      "kind": "blob",
-      "lines": "69-102",
-      "fileLines": 165
+      "kind": "page"
     },
     {
       "url": "https://yugd1211.github.io/",
