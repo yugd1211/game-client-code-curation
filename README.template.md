@@ -61,6 +61,17 @@ VR 리듬게임, Unity, 9인 팀(저장소 README 기준)의 개발 팀장, 2025
 | Achieve.cs | 업적은 조건의 알림을 받으면 자기 조건을 모두 다시 검사하고, 전부 맞으면 해금·알림·저장을 합니다. | L38-L66 | 실제 업적 5개는 조건을 하나씩만 씁니다. 패배한 판에서도 승리 이벤트가 불려 무피격 조건이 맞을 수 있습니다. |
 | Subject.cs | 알림을 받은 관찰자가 그 자리에서 구독을 끊으면 순회 중인 목록이 바뀝니다. 목록을 복사한 뒤 순회합니다. | L18-L26 | 알림 한 번에 목록 하나를 새로 할당합니다. |
 
+### [IRC 채팅서버 (C++)](https://github.com/irssiServer/irc_server)
+
+42서울 과제 ft_irc, C++98과 kqueue로 만든 IRC 서버, 2인 팀, 2023.06~07. 제 범위는 이벤트 루프, 등록 전 인증 상태, 채널 입장과 모드 판정입니다. 소켓 초기화, 명령어별 처리 함수(PRIVMSG, KICK, TOPIC 등), 응답 메시지 형식은 팀원 코드입니다. 명령어와 함수를 잇는 맵과 인자 파싱은 둘이 번갈아 고쳐 줄이 섞여 있어 싣지 않았습니다.
+
+| 파일 | 무엇을 왜 이렇게 설계했나 | 읽을 줄 | 알고 있는 한계 |
+|---|---|---|---|
+| main.cpp, KqueueEventManager.cpp | 클라이언트마다 스레드를 두지 않고 논블로킹 소켓을 kqueue 하나에 읽기 이벤트로 등록했습니다. `kevent` 한 번으로 새 등록 목록을 넘기고 발생한 이벤트를 받아, 서버 소켓이면 accept 후 등록하고 클라이언트 소켓이면 쌓인 바이트만큼 recv 합니다. 오류나 0바이트 수신이면 사용자를 채널에서 빼고 소켓을 닫습니다. | main L61-L103, KqueueEventManager L69-L94 | `AcceptUser` L73의 `clientAddrLen`을 초기화하지 않고 `accept`에 넘깁니다. 응답은 `send`를 바로 부르고 반환값을 보지 않으며, 쓰기 이벤트 분기(main L135-L138)는 로그만 찍습니다. 끊길 때 부르는 `User::AllLeaveChannels()`(User.cpp L82-L85)는 순회 중에 목록을 지워서, 채널 두 곳 이상에 있던 사용자는 일부 채널에 해제된 포인터로 남습니다. |
+| KqueueEventManager.hpp, main.cpp | TCP는 recv 한 번에 명령이 잘리거나 여러 개가 붙어 옵니다. 클라이언트별 버퍼에 이어 붙이고 `\r\n`이 나올 때마다 한 줄씩 꺼내, 등록 전이면 인증 처리로, 등록 후면 명령 실행으로 보냅니다. | 버퍼 L31-L34, L37-L45, 분기 main L109-L120 | 버퍼 길이에 상한이 없어 `\r\n` 없이 계속 보내면 메모리가 늘어납니다. QUIT로 항목을 지운 직후(main L118) 루프 조건(L109)의 `clients[...]`가 빈 항목을 다시 만듭니다. |
+| KqueueEventManager.cpp | NICK, USER, PASS는 어떤 순서로 와도 됩니다. 등록 전 정보는 `User`가 아닌 임시 구조체(KqueueEventManager.hpp L18-L29)에 플래그와 함께 모으고, 세 플래그가 모두 서면 닉네임 중복과 비밀번호를 확인한 뒤에야 `User`를 만듭니다. 그 전에는 일반 명령이 실행되지 않습니다. | L104-L156 | 비밀번호가 틀려도 NICK과 USER까지 다 받은 뒤에야(L152) 판정하고 연결을 끊습니다. |
+| Channel.hpp, Channel.cpp | 초대 전용, 키, 인원 제한, 운영자 목록을 `t_ChannelMode` 한 구조체에 두고 판정 함수를 붙였습니다. 입장은 이미 있는지, 초대받았는지, 키, 인원 순으로 묻고 통과하면 채널 전원에게 JOIN을 보냅니다. | 모드 Channel.hpp L11-L51, 입장 Channel.cpp L23-L49 | `KeyCheck`(Channel.hpp L30)가 `compare` 결과(같으면 0)를 그대로 돌려줘서, 키가 걸린 채널에서 맞는 키는 거절되고 틀린 키는 통과합니다. `ModeOperator`(Channel.cpp L183-L186)는 목록에 없는 사용자를 운영자로 올릴 때 끝 반복자를 역참조합니다. |
+
 ### [MazeGame (C++)](https://github.com/yugd1211/MazeGame_ConsoleProject)
 
 Windows 콘솔 미로 탈출, C++, 1인 프로젝트. Unity 이전 코드라 한 곳만 골랐습니다. 주석 일부는 저장 인코딩 때문에 GitHub에서 깨져 보입니다.
