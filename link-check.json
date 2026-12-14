@@ -1,14 +1,14 @@
 {
   "summary": {
-    "checkedAt": "2026-12-02",
+    "checkedAt": "2026-12-14",
     "files": [
       "README.md",
       "README.template.md"
     ],
-    "total": 7,
+    "total": 8,
     "blob": 0,
     "commit": 0,
-    "page": 7,
+    "page": 8,
     "failed": 0
   },
   "results": [
@@ -20,6 +20,12 @@
     },
     {
       "url": "https://github.com/KGAMeta8PreCollaboration/NT",
+      "ok": true,
+      "status": 200,
+      "kind": "page"
+    },
+    {
+      "url": "https://github.com/irssiServer/irc_server",
       "ok": true,
       "status": 200,
       "kind": "page"
